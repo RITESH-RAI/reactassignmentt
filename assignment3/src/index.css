@@ -1,0 +1,127 @@
+:root {
+  --primary-color: #4a90e2;
+  --error-color: #d0021b;
+  --bg-color: #f5f7fa;
+  --text-color: #333;
+  --border-color: #ccc;
+  --container-bg: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Roboto", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.App {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.App-header h1 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 30px;
+}
+
+.form-container {
+  background: var(--container-bg);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--text-color);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+.error {
+  color: var(--error-color);
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #357abd;
+}
+
+.submit-btn:disabled {
+  background-color: #a0c4e8;
+  cursor: not-allowed;
+}
+
+.submitted-data {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #e8f4f8;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 4px;
+}
+
+.submitted-data h3 {
+  margin-top: 0;
+  color: var(--primary-color);
+}
+
+.submitted-data p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.submitted-data a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.submitted-data a:hover {
+  text-decoration: underline;
+}
